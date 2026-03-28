@@ -1,0 +1,139 @@
+{
+  "meta": {
+    "name": "My Directory",
+    "description": "Example directory data for json-directory-mcp",
+    "total_entries": 10
+  },
+  "entries": [
+    {
+      "id": "fiverr",
+      "name": "Fiverr",
+      "type": "Service Marketplace",
+      "description": "List your services and earn from clients worldwide. Covers writing, design, programming, video, and more.",
+      "url": "https://www.fiverr.com/",
+      "tags": ["freelance", "services", "marketplace", "online"],
+      "section": "Service Roles",
+      "page": "income-options",
+      "reach": "Global",
+      "link_type": "direct",
+      "affiliate_vendor": null
+    },
+    {
+      "id": "upwork",
+      "name": "Upwork",
+      "type": "Freelance Platform",
+      "description": "Find freelance work or hire talent across hundreds of skill categories.",
+      "url": "https://www.upwork.com/",
+      "tags": ["freelance", "remote", "services", "contracts"],
+      "section": "Service Roles",
+      "page": "income-options",
+      "reach": "Global",
+      "link_type": "direct",
+      "affiliate_vendor": null
+    },
+    {
+      "id": "salehoo",
+      "name": "SaleHoo Wholesale Directory",
+      "type": "Wholesale Directory",
+      "description": "Directory of verified wholesale suppliers and dropshippers for online sellers.",
+      "url": "https://www.salehoo.com/",
+      "tags": ["wholesale", "dropship", "ecommerce", "product-sourcing"],
+      "section": "Product Sales",
+      "page": "income-options",
+      "reach": "Global",
+      "link_type": "affiliate",
+      "affiliate_vendor": "salehoo"
+    },
+    {
+      "id": "sba-loans",
+      "name": "SBA Loan Programs",
+      "type": "Government Funding",
+      "description": "Small Business Administration loan programs including 7(a), 504, and microloans.",
+      "url": "https://www.sba.gov/funding-programs/loans",
+      "tags": ["funding", "loans", "government", "small-business"],
+      "section": "Finance and Funding",
+      "page": "resources",
+      "reach": "National",
+      "link_type": "direct",
+      "affiliate_vendor": null
+    },
+    {
+      "id": "score",
+      "name": "SCORE Mentorship",
+      "type": "Mentorship Program",
+      "description": "Free business mentoring and education from experienced entrepreneurs and executives.",
+      "url": "https://www.score.org/",
+      "tags": ["mentorship", "free", "small-business", "education"],
+      "section": "Business Support",
+      "page": "resources",
+      "reach": "National",
+      "link_type": "direct",
+      "affiliate_vendor": null
+    },
+    {
+      "id": "shopify",
+      "name": "Shopify",
+      "type": "Ecommerce Platform",
+      "description": "Build and run an online store. Covers product listings, payments, shipping, and inventory.",
+      "url": "https://www.shopify.com/",
+      "tags": ["ecommerce", "store", "online-selling", "platform"],
+      "section": "Product Sales",
+      "page": "income-options",
+      "reach": "Global",
+      "link_type": "direct",
+      "affiliate_vendor": null
+    },
+    {
+      "id": "udemy",
+      "name": "Udemy",
+      "type": "Online Learning Platform",
+      "description": "Thousands of courses on business, tech, design, and more. Learn at your own pace.",
+      "url": "https://www.udemy.com/",
+      "tags": ["education", "online-courses", "skills", "learning"],
+      "section": "Education and Training",
+      "page": "learning",
+      "reach": "Global",
+      "link_type": "direct",
+      "affiliate_vendor": null
+    },
+    {
+      "id": "quickbooks",
+      "name": "QuickBooks",
+      "type": "Accounting Software",
+      "description": "Small business accounting, invoicing, payroll, and tax tools.",
+      "url": "https://quickbooks.intuit.com/",
+      "tags": ["accounting", "invoicing", "payroll", "finance"],
+      "section": "Operations",
+      "page": "tools",
+      "reach": "Global",
+      "link_type": "direct",
+      "affiliate_vendor": null
+    },
+    {
+      "id": "canva",
+      "name": "Canva",
+      "type": "Design Tool",
+      "description": "Online graphic design platform for creating social media graphics, presentations, logos, and more.",
+      "url": "https://www.canva.com/",
+      "tags": ["design", "marketing", "graphics", "branding"],
+      "section": "Operations",
+      "page": "tools",
+      "reach": "Global",
+      "link_type": "direct",
+      "affiliate_vendor": null
+    },
+    {
+      "id": "us-chamber",
+      "name": "U.S. Chamber of Commerce",
+      "type": "Business Association",
+      "description": "Advocacy, resources, and networking for American businesses of all sizes.",
+      "url": "https://www.uschamber.com/",
+      "tags": ["advocacy", "networking", "small-business", "government"],
+      "section": "Business Support",
+      "page": "resources",
+      "reach": "National",
+      "link_type": "direct",
+      "affiliate_vendor": null
+    }
+  ]
+}
