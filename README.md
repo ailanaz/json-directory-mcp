@@ -35,7 +35,7 @@ npm install
 
 ### 2. Add your data
 
-Replace `data/example.json` with your own file named `data/directory.json`.
+Replace `data/directory.json` with your own data. The included file has 10 sample entries so the server works immediately after install - swap it out when you're ready.
 
 Your JSON must follow this structure:
 
